@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GATE Course Counter — All Courses ₹499</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO : admit-card header strip -->
+  <header class="ticket-header">
+    <div class="ticket-header__row">
+      <div class="ticket-header__id">
+        <span class="eyebrow">FORM GC/2026</span>
+        <h1 class="stamp-type">Admit Card&nbsp;to the<br>Course Counter</h1>
+      </div>
+      <div class="ticket-header__stamp" aria-hidden="true">
+        <div class="stamp-badge stamp-badge--hero">
+          <span>₹499</span>
+          <small>flat · every course</small>
+        </div>
+      </div>
+    </div>
+    <p class="ticket-header__sub">
+      MadeEasy · GATE Academy (Go Classes) · PW · GFG — every branch, one counter, one price.
+      Pick your academy, pick your branch, walk out with the course.
+    </p>
+  </header>
+
+  <div class="perforation" aria-hidden="true"></div>
+
+  <!-- ACADEMY LEDGER -->
+  <main>
+    <section class="ledger" aria-label="Academies">
+      <div class="ledger__caption">
+        <span class="eyebrow">SECTION A</span>
+        <h2>Select your academy</h2>
+      </div>
+
+      <div id="academy-list" class="stub-grid"><!-- injected by script.js --></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Counter closes when you close the tab. Payments verified by hand — patience appreciated.</p>
+  </footer>
+
+  <!-- BRANCH / COURSE PANEL (slides up as a sheet) -->
+  <div id="panel-backdrop" class="panel-backdrop" hidden>
+    <div id="panel" class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title">
+      <button class="panel__close" id="panel-close" aria-label="Close">✕</button>
+      <span class="eyebrow" id="panel-eyebrow">SECTION B</span>
+      <h2 id="panel-title">Branch</h2>
+      <div id="panel-body"></div>
+    </div>
+  </div>
+
+  <!-- PAYMENT COUNTER MODAL -->
+  <div id="pay-backdrop" class="panel-backdrop" hidden>
+    <div class="panel panel--narrow" role="dialog" aria-modal="true" aria-labelledby="pay-title">
+      <button class="panel__close" id="pay-close" aria-label="Close">✕</button>
+      <span class="eyebrow">PAYMENT COUNTER</span>
+      <h2 id="pay-title">Course name</h2>
+      <p class="pay-order" id="pay-order"></p>
+
+      <img src="assets/payment-qr.png" alt="Scan to pay via UPI" class="pay-qr" />
+      <p class="pay-upi">UPI ID: <span id="pay-upi-id">shakti9993@axl</span></p>
+
+      <div class="stamp-badge stamp-badge--pay">
+        <span>₹499</span>
+        <small>scan &amp; pay</small>
+      </div>
+
+      <ol class="pay-steps">
+        <li>Scan the QR above with any UPI app and pay <strong>₹499</strong>.</li>
+        <li>Take a screenshot of the successful payment as your proof.</li>
+        <li>Keep the screenshot safe — it's your payment confirmation.</li>
+      </ol>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
